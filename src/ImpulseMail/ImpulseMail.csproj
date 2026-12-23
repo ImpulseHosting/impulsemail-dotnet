@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>ImpulseMail</PackageId>
+    <Version>0.3.0</Version>
+    <Authors>Practical Objects, LLC dba Impulse Hosting</Authors>
+    <Company>Impulse Hosting</Company>
+    <Description>Official zero-dependency .NET SDK for all 73 ImpulseMail v1 HTTP API endpoints and HMAC-SHA256 signed webhooks.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://docs.impulsemail.io/developers/sdks</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ImpulseHosting/impulsemail-dotnet</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>email;transactional-email;smtp;webhooks;impulsemail</PackageTags>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
